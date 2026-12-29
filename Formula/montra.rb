@@ -2,8 +2,8 @@
 class Montra < Formula
   desc "Turns an app into store screenshots"
   homepage "https://github.com/hsousa/montra"
-  url "https://github.com/hsousa/montra/releases/download/0.12.0/montra-0.12.0-macos-arm64.zip"
-  sha256 "b1fe81ca7da268e3699fc74f7dc24bcfed57c8787c9a3e6c296ecdd64d4ecf3b"
+  url "https://github.com/hsousa/montra/releases/download/0.13.0/montra-0.13.0-macos-arm64.zip"
+  sha256 "79ade4e0693547843ebdc1b2a07160c083189e52e4de57c7517ebb83a7fd44c9"
   # MIT, but not the device frames and the 3D models: see the README.
   license :cannot_represent
 
